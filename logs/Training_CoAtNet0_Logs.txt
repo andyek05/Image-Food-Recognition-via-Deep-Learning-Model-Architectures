@@ -8,3 +8,225 @@ Using 10100 files for validation.
 
 Saved 'configs/class_mapping.json'.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Model: FoodCoAtNet0 (coatnet_0_rw_224.sw_in1k)
+Total params        : 26,745,767
+Trainable params S1 : 79,205
+Non-trainable params: 26,666,562
+
+--- STAGE 1: Training Top Head (10 Epochs) ---
+Epoch 1/10
+  Step 500/2841 - 200ms/step - accuracy: 0.3928 - loss: 2.5375
+  Step 1000/2841 - 190ms/step - accuracy: 0.4485 - loss: 2.2441
+  Step 1500/2841 - 187ms/step - accuracy: 0.4734 - loss: 2.1252
+  Step 2000/2841 - 185ms/step - accuracy: 0.4893 - loss: 2.0571
+  Step 2500/2841 - 185ms/step - accuracy: 0.5007 - loss: 2.0029
+  Step 2841/2841 - 184ms/step - accuracy: 0.5063 - loss: 1.9771
+  Summary: 577s - accuracy: 0.5063 - loss: 1.9771 - val_accuracy: 0.6020 - val_loss: 1.5677 - learning_rate: 0.001000
+  ✅ Epoch 1: val_accuracy improved to 0.6020, saving model to models/food_model_coatnet0.pth
+Epoch 2/10
+  Step 500/2841 - 182ms/step - accuracy: 0.5632 - loss: 1.7033
+  Step 1000/2841 - 181ms/step - accuracy: 0.5620 - loss: 1.7131
+  Step 1500/2841 - 181ms/step - accuracy: 0.5636 - loss: 1.7076
+  Step 2000/2841 - 181ms/step - accuracy: 0.5622 - loss: 1.7162
+  Step 2500/2841 - 181ms/step - accuracy: 0.5620 - loss: 1.7193
+  Step 2841/2841 - 180ms/step - accuracy: 0.5624 - loss: 1.7187
+  Summary: 567s - accuracy: 0.5624 - loss: 1.7187 - val_accuracy: 0.6133 - val_loss: 1.4963 - learning_rate: 0.001000
+  ✅ Epoch 2: val_accuracy improved to 0.6133, saving model to models/food_model_coatnet0.pth
+Epoch 3/10
+  Step 500/2841 - 182ms/step - accuracy: 0.5794 - loss: 1.6177
+  Step 1000/2841 - 181ms/step - accuracy: 0.5768 - loss: 1.6402
+  Step 1500/2841 - 181ms/step - accuracy: 0.5761 - loss: 1.6469
+  Step 2000/2841 - 181ms/step - accuracy: 0.5732 - loss: 1.6602
+  Step 2500/2841 - 180ms/step - accuracy: 0.5725 - loss: 1.6665
+  Step 2841/2841 - 180ms/step - accuracy: 0.5734 - loss: 1.6616
+  Summary: 567s - accuracy: 0.5734 - loss: 1.6616 - val_accuracy: 0.6140 - val_loss: 1.4924 - learning_rate: 0.001000
+  ✅ Epoch 3: val_accuracy improved to 0.6140, saving model to models/food_model_coatnet0.pth
+Epoch 4/10
+  Step 500/2841 - 181ms/step - accuracy: 0.5900 - loss: 1.5855
+  Step 1000/2841 - 181ms/step - accuracy: 0.5857 - loss: 1.6027
+  Step 1500/2841 - 181ms/step - accuracy: 0.5836 - loss: 1.6127
+  Step 2000/2841 - 181ms/step - accuracy: 0.5812 - loss: 1.6166
+  Step 2500/2841 - 180ms/step - accuracy: 0.5794 - loss: 1.6259
+  Step 2841/2841 - 180ms/step - accuracy: 0.5788 - loss: 1.6283
+  Summary: 567s - accuracy: 0.5788 - loss: 1.6283 - val_accuracy: 0.6177 - val_loss: 1.4725 - learning_rate: 0.001000
+  ✅ Epoch 4: val_accuracy improved to 0.6177, saving model to models/food_model_coatnet0.pth
+Epoch 5/10
+  Step 500/2841 - 182ms/step - accuracy: 0.5904 - loss: 1.5722
+  Step 1000/2841 - 181ms/step - accuracy: 0.5892 - loss: 1.5793
+  Step 1500/2841 - 181ms/step - accuracy: 0.5879 - loss: 1.5875
+  Step 2000/2841 - 181ms/step - accuracy: 0.5865 - loss: 1.5921
+  Step 2500/2841 - 181ms/step - accuracy: 0.5857 - loss: 1.5965
+  Step 2841/2841 - 180ms/step - accuracy: 0.5841 - loss: 1.6008
+  Summary: 567s - accuracy: 0.5841 - loss: 1.6008 - val_accuracy: 0.6302 - val_loss: 1.4337 - learning_rate: 0.001000
+  ✅ Epoch 5: val_accuracy improved to 0.6302, saving model to models/food_model_coatnet0.pth
+Epoch 6/10
+  Step 500/2841 - 181ms/step - accuracy: 0.5911 - loss: 1.5594
+  Step 1000/2841 - 181ms/step - accuracy: 0.5877 - loss: 1.5769
+  Step 1500/2841 - 181ms/step - accuracy: 0.5890 - loss: 1.5806
+  Step 2000/2841 - 181ms/step - accuracy: 0.5873 - loss: 1.5869
+  Step 2500/2841 - 180ms/step - accuracy: 0.5860 - loss: 1.5889
+  Step 2841/2841 - 180ms/step - accuracy: 0.5853 - loss: 1.5922
+  Summary: 567s - accuracy: 0.5853 - loss: 1.5922 - val_accuracy: 0.6268 - val_loss: 1.4345 - learning_rate: 0.001000
+Epoch 7/10
+  Step 500/2841 - 181ms/step - accuracy: 0.5990 - loss: 1.5212
+  Step 1000/2841 - 181ms/step - accuracy: 0.5958 - loss: 1.5439
+  Step 1500/2841 - 181ms/step - accuracy: 0.5931 - loss: 1.5600
+  Step 2000/2841 - 181ms/step - accuracy: 0.5912 - loss: 1.5695
+  Step 2500/2841 - 180ms/step - accuracy: 0.5900 - loss: 1.5749
+  Step 2841/2841 - 180ms/step - accuracy: 0.5900 - loss: 1.5777
+  Summary: 567s - accuracy: 0.5900 - loss: 1.5777 - val_accuracy: 0.6306 - val_loss: 1.4299 - learning_rate: 0.001000
+  ✅ Epoch 7: val_accuracy improved to 0.6306, saving model to models/food_model_coatnet0.pth
+Epoch 8/10
+  Step 500/2841 - 182ms/step - accuracy: 0.6046 - loss: 1.5203
+  Step 1000/2841 - 181ms/step - accuracy: 0.5992 - loss: 1.5331
+  Step 1500/2841 - 181ms/step - accuracy: 0.5975 - loss: 1.5467
+  Step 2000/2841 - 181ms/step - accuracy: 0.5951 - loss: 1.5547
+  Step 2500/2841 - 181ms/step - accuracy: 0.5944 - loss: 1.5599
+  Step 2841/2841 - 181ms/step - accuracy: 0.5937 - loss: 1.5635
+  Summary: 567s - accuracy: 0.5937 - loss: 1.5635 - val_accuracy: 0.6361 - val_loss: 1.4147 - learning_rate: 0.001000
+  ✅ Epoch 8: val_accuracy improved to 0.6361, saving model to models/food_model_coatnet0.pth
+Epoch 9/10
+  Step 500/2841 - 182ms/step - accuracy: 0.6002 - loss: 1.5246
+  Step 1000/2841 - 181ms/step - accuracy: 0.5981 - loss: 1.5394
+  Step 1500/2841 - 181ms/step - accuracy: 0.5996 - loss: 1.5339
+  Step 2000/2841 - 181ms/step - accuracy: 0.5972 - loss: 1.5455
+  Step 2500/2841 - 181ms/step - accuracy: 0.5955 - loss: 1.5523
+  Step 2841/2841 - 181ms/step - accuracy: 0.5947 - loss: 1.5549
+  Summary: 567s - accuracy: 0.5947 - loss: 1.5549 - val_accuracy: 0.6396 - val_loss: 1.3864 - learning_rate: 0.001000
+  ✅ Epoch 9: val_accuracy improved to 0.6396, saving model to models/food_model_coatnet0.pth
+Epoch 10/10
+  Step 500/2841 - 182ms/step - accuracy: 0.5945 - loss: 1.5354
+  Step 1000/2841 - 181ms/step - accuracy: 0.5960 - loss: 1.5357
+  Step 1500/2841 - 181ms/step - accuracy: 0.5978 - loss: 1.5323
+  Step 2000/2841 - 181ms/step - accuracy: 0.5966 - loss: 1.5395
+  Step 2500/2841 - 181ms/step - accuracy: 0.5960 - loss: 1.5440
+  Step 2841/2841 - 181ms/step - accuracy: 0.5947 - loss: 1.5500
+  Summary: 568s - accuracy: 0.5947 - loss: 1.5500 - val_accuracy: 0.6342 - val_loss: 1.4083 - learning_rate: 0.001000
+
+--- STAGE 2: Fine-Tuning CoAtNet0 Top Layers (12 Epochs) ---
+Trainable params S2 : 17,081,729
+
+Epoch 1/12
+  Step 500/2841 - 257ms/step - accuracy: 0.6429 - loss: 1.3462
+  Step 1000/2841 - 255ms/step - accuracy: 0.6563 - loss: 1.3013
+  Step 1500/2841 - 254ms/step - accuracy: 0.6679 - loss: 1.2582
+  Step 2000/2841 - 254ms/step - accuracy: 0.6754 - loss: 1.2351
+  Step 2500/2841 - 254ms/step - accuracy: 0.6813 - loss: 1.2110
+  Step 2841/2841 - 254ms/step - accuracy: 0.6843 - loss: 1.1984
+  Summary: 775s - accuracy: 0.6843 - loss: 1.1984 - val_accuracy: 0.7279 - val_loss: 1.0240 - learning_rate: 0.000010
+  ✅ Epoch 1: val_accuracy improved to 0.7279, saving model to models/food_model_coatnet0.pth
+Epoch 2/12
+  Step 500/2841 - 255ms/step - accuracy: 0.7326 - loss: 1.0107
+  Step 1000/2841 - 254ms/step - accuracy: 0.7322 - loss: 1.0046
+  Step 1500/2841 - 254ms/step - accuracy: 0.7314 - loss: 1.0001
+  Step 2000/2841 - 254ms/step - accuracy: 0.7339 - loss: 0.9917
+  Step 2500/2841 - 253ms/step - accuracy: 0.7340 - loss: 0.9883
+  Step 2841/2841 - 253ms/step - accuracy: 0.7349 - loss: 0.9832
+  Summary: 783s - accuracy: 0.7349 - loss: 0.9832 - val_accuracy: 0.7567 - val_loss: 0.9200 - learning_rate: 0.000010
+  ✅ Epoch 2: val_accuracy improved to 0.7567, saving model to models/food_model_coatnet0.pth
+Epoch 3/12
+  Step 500/2841 - 286ms/step - accuracy: 0.7686 - loss: 0.8457
+  Step 1000/2841 - 284ms/step - accuracy: 0.7666 - loss: 0.8503
+  Step 1500/2841 - 285ms/step - accuracy: 0.7676 - loss: 0.8503
+  Step 2000/2841 - 285ms/step - accuracy: 0.7676 - loss: 0.8499
+  Step 2500/2841 - 285ms/step - accuracy: 0.7664 - loss: 0.8557
+  Step 2841/2841 - 285ms/step - accuracy: 0.7666 - loss: 0.8536
+  Summary: 873s - accuracy: 0.7666 - loss: 0.8536 - val_accuracy: 0.7713 - val_loss: 0.8660 - learning_rate: 0.000010
+  ✅ Epoch 3: val_accuracy improved to 0.7713, saving model to models/food_model_coatnet0.pth
+Epoch 4/12
+  Step 500/2841 - 284ms/step - accuracy: 0.7901 - loss: 0.7523
+  Step 1000/2841 - 283ms/step - accuracy: 0.7903 - loss: 0.7521
+  Step 1500/2841 - 282ms/step - accuracy: 0.7896 - loss: 0.7570
+  Step 2000/2841 - 282ms/step - accuracy: 0.7905 - loss: 0.7550
+  Step 2500/2841 - 282ms/step - accuracy: 0.7897 - loss: 0.7556
+  Step 2841/2841 - 281ms/step - accuracy: 0.7898 - loss: 0.7562
+  Summary: 861s - accuracy: 0.7898 - loss: 0.7562 - val_accuracy: 0.7815 - val_loss: 0.8295 - learning_rate: 0.000010
+  ✅ Epoch 4: val_accuracy improved to 0.7815, saving model to models/food_model_coatnet0.pth
+Epoch 5/12
+  Step 500/2841 - 283ms/step - accuracy: 0.8087 - loss: 0.6897
+  Step 1000/2841 - 315ms/step - accuracy: 0.8103 - loss: 0.6820
+  Step 1500/2841 - 467ms/step - accuracy: 0.8094 - loss: 0.6820
+  Step 2000/2841 - 414ms/step - accuracy: 0.8091 - loss: 0.6844
+  Step 2500/2841 - 382ms/step - accuracy: 0.8085 - loss: 0.6835
+  Step 2841/2841 - 366ms/step - accuracy: 0.8091 - loss: 0.6818
+  Summary: 1094s - accuracy: 0.8091 - loss: 0.6818 - val_accuracy: 0.7870 - val_loss: 0.8061 - learning_rate: 0.000010
+  ✅ Epoch 5: val_accuracy improved to 0.7870, saving model to models/food_model_coatnet0.pth
+Epoch 6/12
+  Step 500/2841 - 254ms/step - accuracy: 0.8271 - loss: 0.6064
+  Step 1000/2841 - 255ms/step - accuracy: 0.8263 - loss: 0.6101
+  Step 1500/2841 - 251ms/step - accuracy: 0.8278 - loss: 0.6055
+  Step 2000/2841 - 250ms/step - accuracy: 0.8292 - loss: 0.6039
+  Step 2500/2841 - 251ms/step - accuracy: 0.8283 - loss: 0.6083
+  Step 2841/2841 - 251ms/step - accuracy: 0.8277 - loss: 0.6107
+  Summary: 767s - accuracy: 0.8277 - loss: 0.6107 - val_accuracy: 0.7941 - val_loss: 0.7887 - learning_rate: 0.000010
+  ✅ Epoch 6: val_accuracy improved to 0.7941, saving model to models/food_model_coatnet0.pth
+Epoch 7/12
+  Step 500/2841 - 254ms/step - accuracy: 0.8417 - loss: 0.5488
+  Step 1000/2841 - 253ms/step - accuracy: 0.8423 - loss: 0.5454
+  Step 1500/2841 - 253ms/step - accuracy: 0.8420 - loss: 0.5508
+  Step 2000/2841 - 253ms/step - accuracy: 0.8416 - loss: 0.5536
+  Step 2500/2841 - 253ms/step - accuracy: 0.8422 - loss: 0.5521
+  Step 2841/2841 - 253ms/step - accuracy: 0.8425 - loss: 0.5530
+  Summary: 773s - accuracy: 0.8425 - loss: 0.5530 - val_accuracy: 0.7959 - val_loss: 0.7763 - learning_rate: 0.000010
+  ✅ Epoch 7: val_accuracy improved to 0.7959, saving model to models/food_model_coatnet0.pth
+Epoch 8/12
+  Step 500/2841 - 255ms/step - accuracy: 0.8602 - loss: 0.4945
+  Step 1000/2841 - 254ms/step - accuracy: 0.8580 - loss: 0.4934
+  Step 1500/2841 - 253ms/step - accuracy: 0.8583 - loss: 0.4933
+  Step 2000/2841 - 253ms/step - accuracy: 0.8579 - loss: 0.4958
+  Step 2500/2841 - 253ms/step - accuracy: 0.8572 - loss: 0.4968
+  Step 2841/2841 - 253ms/step - accuracy: 0.8567 - loss: 0.4962
+  Summary: 773s - accuracy: 0.8567 - loss: 0.4962 - val_accuracy: 0.7958 - val_loss: 0.7740 - learning_rate: 0.000010
+Epoch 9/12
+  Step 500/2841 - 254ms/step - accuracy: 0.8721 - loss: 0.4403
+  Step 1000/2841 - 254ms/step - accuracy: 0.8709 - loss: 0.4469
+  Step 1500/2841 - 253ms/step - accuracy: 0.8711 - loss: 0.4448
+  Step 2000/2841 - 253ms/step - accuracy: 0.8714 - loss: 0.4461
+  Step 2500/2841 - 253ms/step - accuracy: 0.8710 - loss: 0.4455
+  Step 2841/2841 - 253ms/step - accuracy: 0.8709 - loss: 0.4470
+  Summary: 774s - accuracy: 0.8709 - loss: 0.4470 - val_accuracy: 0.8008 - val_loss: 0.7675 - learning_rate: 0.000010
+  ✅ Epoch 9: val_accuracy improved to 0.8008, saving model to models/food_model_coatnet0.pth
+Epoch 10/12
+  Step 500/2841 - 254ms/step - accuracy: 0.8882 - loss: 0.3830
+  Step 1000/2841 - 254ms/step - accuracy: 0.8863 - loss: 0.3909
+  Step 1500/2841 - 254ms/step - accuracy: 0.8845 - loss: 0.3944
+  Step 2000/2841 - 253ms/step - accuracy: 0.8835 - loss: 0.3978
+  Step 2500/2841 - 253ms/step - accuracy: 0.8827 - loss: 0.4016
+  Step 2841/2841 - 283ms/step - accuracy: 0.8824 - loss: 0.4023
+  Summary: 860s - accuracy: 0.8824 - loss: 0.4023 - val_accuracy: 0.8014 - val_loss: 0.7734 - learning_rate: 0.000010
+  ✅ Epoch 10: val_accuracy improved to 0.8014, saving model to models/food_model_coatnet0.pth
+  ⏳ EarlyStopping counter: 1/3
+Epoch 11/12
+  Step 500/2841 - 254ms/step - accuracy: 0.9012 - loss: 0.3409
+  Step 1000/2841 - 254ms/step - accuracy: 0.8997 - loss: 0.3432
+  Step 1500/2841 - 254ms/step - accuracy: 0.8963 - loss: 0.3535
+  Step 2000/2841 - 253ms/step - accuracy: 0.8949 - loss: 0.3573
+  Step 2500/2841 - 253ms/step - accuracy: 0.8939 - loss: 0.3595
+  Step 2841/2841 - 253ms/step - accuracy: 0.8941 - loss: 0.3598
+  Summary: 774s - accuracy: 0.8941 - loss: 0.3598 - val_accuracy: 0.8025 - val_loss: 0.7789 - learning_rate: 0.000010
+  ✅ Epoch 11: val_accuracy improved to 0.8025, saving model to models/food_model_coatnet0.pth
+  ⏳ EarlyStopping counter: 2/3
+Epoch 12/12
+  Step 500/2841 - 254ms/step - accuracy: 0.9103 - loss: 0.3100
+  Step 1000/2841 - 254ms/step - accuracy: 0.9073 - loss: 0.3191
+  Step 1500/2841 - 254ms/step - accuracy: 0.9063 - loss: 0.3205
+  Step 2000/2841 - 253ms/step - accuracy: 0.9072 - loss: 0.3188
+  Step 2500/2841 - 253ms/step - accuracy: 0.9065 - loss: 0.3204
+  Step 2841/2841 - 253ms/step - accuracy: 0.9058 - loss: 0.3216
+  Summary: 774s - accuracy: 0.9058 - loss: 0.3216 - val_accuracy: 0.8017 - val_loss: 0.7857 - learning_rate: 0.000010
+  ⏳ EarlyStopping counter: 3/3
+  🛑 Early stopping triggered at Stage 2 Epoch 12. Restoring best weights.
+
+Saved final trained model file as 'models/food_model_coatnet0.pth'
+
+==================================================
+COMPUTING F1-SCORE & DETAILED EVALUATION METRICS
+==================================================
+
+--- MODEL EVALUATION SUMMARY (COATNET0) ---
+Top-1 Accuracy : 80.25%
+Macro Precision: 80.44%
+Macro Recall   : 80.20%
+Macro F1-Score : 80.14%
+==================================================

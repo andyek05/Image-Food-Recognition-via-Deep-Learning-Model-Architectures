@@ -17,14 +17,19 @@ pip install tensorflow numpy pillow scikit-learn
 ```
 
 ### 3. Run Inference on a Sample Image
-For running with **EfficientNetB0** (Our preferred choice):
-```bash
-python3 src/predict.py samples/my-special-order-pizza.jpg --model efficientnetb0
-```
-
-For running with **MobileNetV2**:
+For running with **MobileNetV2** (Our Preferred Choice for Offline Mobile Application):
 ```bash
 python3 src/predict.py samples/my-special-order-pizza.jpg --model mobilenetv2
+```
+
+For running with **CoAtNet** (Our Preferred Choice for Cloud/Server API Application):
+```bash
+python3 src/predict.py samples/my-special-order-pizza.jpg --model coatnet
+```
+
+For running with **EfficientNetB0**:
+```bash
+python3 src/predict.py samples/my-special-order-pizza.jpg --model efficientnetb0
 ```
 
 For running with **ResNet50**:
@@ -36,20 +41,22 @@ python3 src/predict.py samples/my-special-order-pizza.jpg --model resnet50
 
 All models were trained and evaluated on the **Food-101** test split (101 food categories, 25,250 test images) at `224 × 224` resolution.
 
-| Architecture | Family | Top-1 Accuracy | Macro Precision | Macro Recall | Macro F1-Score | Model Size | Status |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **MobileNetV2** | Lightweight Mobile | **74.93%** | **75.83%** | **75.02%** | **74.99%** | 22.9 MB | Completed |
-| **EfficientNetB0** | NAS-Optimized CNN | 73.26% | 73.81% | 73.34% | 73.30% | 39.1 MB | Completed |
-| **ResNet50** | Classic Residual CNN | 68.26% | 69.45% | 68.43% | 68.29% | 212.1 MB | Completed |
+| Architecture | Family | Top-1 Accuracy | Macro Precision | Macro Recall | Macro F1-Score | Model Size | Latency | Status |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **MobileNetV2** | Lightweight Mobile | **74.93%** | **75.83%** | **75.02%** | **74.99%** | 22.9 MB | 207.08 ms | Completed |
+| **EfficientNetB0** | NAS-Optimized CNN | 73.26% | 73.81% | 73.34% | 73.30% | 39.1 MB | 493.32 ms | Completed |
+| **ResNet50** | Classic Residual CNN | 68.26% | 69.45% | 68.43% | 68.29% | 212.1 MB | 354.72 ms | Completed |
+| **CoAtNet** | Attention-based Hybrid | 80.25% | 80.44% | 80.20% | 80.14% | 102.2MB | 35.06 ms | Completed |
 
 ---
 
-## Key Engineering Observation: Validation Metrics vs. Real-World Generalization
+## Key Engineering Observation and Conclusion on Best Model for Mobile Application
 
-While **MobileNetV2** achieved higher scores across every metric on the official Food-101 test set (**74.99% F1-score** vs. **73.30%** for EfficientNetB0), qualitative testing on external, real-world food images outside the dataset revealed a notable generalization gap:
+From the overall result of the Benchmark Comparison, we can see that **MobileNetV2** produces the **best accuracy result with the limited parameter it has**, thus **less resource required** to run the model for predictions. So, in conclusion, when it comes to Offline Mobile Application, MobileNetV2 holds the best model while adapting well with the benchmark constraint.
 
-* **MobileNetV2 (In-Distribution Sensitivity):** Performs strongly on curated images matching Food-101's lighting, framing, and background distribution, but degrades noticeably on out-of-distribution (OOD) real-world photos with varied angles, plating, or clutter.
-* **EfficientNetB0 (Superior OOD Robustness):** Despite a ~1.67% lower test F1-score, EfficientNetB0 produces significantly more reliable predictions on unseen external samples (`samples/`). Its compound scaling and Squeeze-and-Excitation (SE) channel attention help capture broader structural food features rather than overfitting to dataset-specific textures.
+Although MobileNetV2 was concluded as the best model for Offline Mobile Application, **CoAtNet** is the **best model in terms of Accuracy** as it produces the highest and constant accuracy.
+
+While both **MobileNetV2 and CoAtNet** is the **best model** for its own respective application **in terms of accuracy and adaptability**, but things cant be said the same for ResNet50. With the constraint of the benchmark, **ResNet50** performs the **worse with the parameter and resources required to run the model for predictions along with the low accuracy** it predicts during validation.
 
 ---
 
